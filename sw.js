@@ -1,5 +1,5 @@
 // 앱 파일을 저장해 두고 오프라인에서 연다. 앱을 고치면 VERSION을 올린다.
-const VERSION = 'car-app-1';
+const VERSION = 'car-app-2';
 const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => e.waitUntil(
